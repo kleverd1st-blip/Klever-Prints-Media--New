@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b68">
+  <meta name="description" content="Klever Prints Media — printing, branding and signage in Ibadan, Nigeria.">
+  <title>Klever Prints Media</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Klever Prints Media home">
+    <span class="brand-mark">K<span>P</span></span>
+    <span class="brand-name">KLEVER <small>PRINTS MEDIA</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav id="mainNav">
+    <a href="#services">Services</a><a href="#order">Place an order</a><a href="#payment">Payment</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> PRINTING · BRANDING · SIGNAGE</p>
+      <h1>Your ideas.<br><em>Printed brilliantly.</em></h1>
+      <p class="hero-text">Professional printing and branding solutions for businesses, events and individuals — delivered with care.</p>
+      <div class="hero-actions">
+        <a class="btn btn-orange" href="#order">Start an order <b>↗</b></a>
+        <a class="btn btn-ghost" href="#services">Explore services</a>
+      </div>
+      <div class="hero-note"><span>📍</span> Mokola, Ibadan, Oyo State <i></i> <span>☎</span> 08063259606</div>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+      <div class="print-card card-back"><div class="card-lines"></div><b>MAKE IT<br>MEMORABLE.</b></div>
+      <div class="print-card card-front"><div class="mini-logo">KP</div><div class="card-label">KLEVER PRINTS MEDIA</div><div class="card-big">PRINT<br><em>WITH</em><br>IMPACT.</div><div class="card-foot">WE PRINT. WE BRAND. WE DELIVER KLEVERLY.</div></div>
+      <div class="orange-stamp">QUALITY<br>FIRST</div>
+    </div>
+  </section>
+
+  <section class="trust-row"><span>BUILT FOR YOUR BRAND</span><b>PRINT</b><i>✦</i><b>BRAND</b><i>✦</i><b>DELIVER</b></section>
+
+  <section class="section" id="services">
+    <div class="section-head"><div><p class="eyebrow">WHAT WE DO</p><h2>Print solutions<br><em>that stand out.</em></h2></div><p>From everyday business essentials to bold outdoor displays, get quality work tailored to your needs.</p></div>
+    <div class="service-grid">
+      <article class="service-card"><span>01</span><div class="service-icon">▧</div><h3>Large format printing</h3><p>Flex banners, roll-up banners, indoor and outdoor signage.</p></article>
+      <article class="service-card"><span>02</span><div class="service-icon">✳</div><h3>Brand identity</h3><p>Business cards, flyers, stickers and branded stationery.</p></article>
+      <article class="service-card"><span>03</span><div class="service-icon">▤</div><h3>Apparel & merchandise</h3><p>T-shirts, polos, hoodies, caps and custom mugs.</p></article>
+      <article class="service-card"><span>04</span><div class="service-icon">▥</div><h3>Books & publications</h3><p>Jotters, notepads, exercise books, magazines and programmes.</p></article>
+    </div>
+    <div class="service-tags"><span>Flex banners</span><span>SAV stickers</span><span>Business cards</span><span>Programmes</span><span>Signage</span><span>Custom apparel</span><span>ID cards</span><span>Mugs & caps</span></div>
+  </section>
+
+  <section class="order-section" id="order">
+    <div class="order-intro">
+      <p class="eyebrow">LET'S MAKE SOMETHING</p><h2>Tell us what<br><em>you have in mind.</em></h2>
+      <p>Share your requirements. We'll review the details and confirm your quotation before you make payment or production begins.</p>
+      <div class="promise"><b>HOW IT WORKS</b><p><strong>01</strong> Tell us what you need</p><p><strong>02</strong> We confirm your quote</p><p><strong>03</strong> Make payment and send receipt</p><p><strong>04</strong> We proceed after verification</p></div>
+    </div>
+    <form id="quoteForm" class="quote-form">
+      <div class="form-title"><span>ORDER REQUEST</span><small>STEP 1 OF 2</small></div>
+      <label>Full name<input name="name" required placeholder="Enter your name"></label>
+      <div class="form-row">
+        <label>Phone number<input name="phone" required type="tel" placeholder="e.g. 08012345678"></label>
+        <label>Service
+          <select name="service" required>
+            <option value="">Choose a service</option>
+            <option>Flex Banner</option><option>SAV Stickers</option><option>Jotter / Notepad</option><option>Exercise Book</option><option>Program Cards</option><option>Magazines</option><option>Customized Shirts</option><option>Business Cards</option><option>Flyers</option><option>Roll-up Banner</option><option>Caps</option><option>Mugs</option><option>ID Cards</option><option>Indoor & Outdoor Signage</option><option>Other</option>
+          </select>
+        </label>
+      </div>
+      <div class="form-row">
+        <label>Quantity<input name="quantity" type="number" min="1" value="1" required></label>
+        <label>Size / dimensions<input name="size" placeholder="e.g. 6ft × 4ft"></label>
+      </div>
+      <label>Material / finishing<input name="material" placeholder="e.g. flex, SAV, matte, gloss"></label>
+      <div class="form-row">
+        <label>Need design?
+          <select name="design"><option>No, I have artwork</option><option>Yes, I need design</option><option>I need advice</option></select>
+        </label>
+        <label>Delivery
+          <select name="delivery"><option>Call to locate us — Mokola, Ibadan</option><option>Nationwide waybill</option><option>Other arrangement</option></select>
+        </label>
+      </div>
+      <label>Additional details<textarea name="details" rows="3" placeholder="Tell us about your project or deadline"></textarea></label>
+      <button class="btn btn-orange submit-btn" type="submit">Send order request on WhatsApp <b>↗</b></button>
+      <p class="form-foot">This sends your request to Klever Prints Media on WhatsApp. Your order is not confirmed until we contact you.</p>
+      <p id="formStatus" class="status" role="status"></p>
+    </form>
+  </section>
+
+  <section class="payment-section" id="payment">
+    <div class="section-head payment-head"><div><p class="eyebrow">SIMPLE & SECURE</p><h2>Payment<br><em>made clear.</em></h2></div><p>Please wait for your quotation and confirmation before transferring. Verify the account name before sending money.</p></div>
+    <div class="payment-grid">
+      <article class="bank-card"><div class="bank-top"><span class="bank-symbol">F</span><span>TRANSFER OPTION 01</span></div><h3>FirstBank</h3><p class="account-name">Yusuff Abdulhakeem Adeyinka</p><div class="account-number">3045741794</div><button class="copy-btn" data-copy="3045741794">Copy account number</button></article>
+      <article class="bank-card opay"><div class="bank-top"><span class="bank-symbol">O</span><span>TRANSFER OPTION 02</span></div><h3>OPay</h3><p class="account-name">Yusuff Adeyinka Abdulhakeem</p><div class="account-number">8132696625</div><button class="copy-btn" data-copy="8132696625">Copy account number</button></article>
+    </div>
+    <div class="receipt-callout"><div><b>Already made a transfer?</b><p>Send your payment receipt on WhatsApp. We'll verify the payment before approving production.</p></div><a class="btn btn-dark" id="receiptLink" href="https://wa.me/2348132696625?text=Hello%20Klever%20Prints%20Media%2C%20I%20have%20made%20payment%20and%20would%20like%20to%20send%20my%20receipt." target="_blank" rel="noopener">Send payment receipt ↗</a></div>
+    <p class="payment-warning">Important: A transfer receipt is not proof of cleared funds. Production begins only after payment is confirmed in our account.</p>
+  </section>
+
+  <section class="contact-section" id="contact"><div><p class="eyebrow">LET'S TALK</p><h2>Ready when<br><em>you are.</em></h2><p>Mokola, Ibadan, Oyo State, Nigeria</p></div><div class="contact-links"><a href="https://wa.me/2348132696625" target="_blank" rel="noopener">WhatsApp <b>08132696625 ↗</b></a><a href="tel:08063259606">Call us <b>08063259606 ↗</b></a></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">K<span>P</span></span><span class="brand-name">KLEVER <small>PRINTS MEDIA</small></span></a><p>We Print. We Brand. We Deliver Kleverly.</p><small>© <span id="year"></span> Klever Prints Media. All rights reserved.</small></footer>
+<a class="floating-wa" href="https://wa.me/2348132696625" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">✆</a>
+<script src="app.js"></script>
+</body>
+</html>
